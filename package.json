@@ -1,6 +1,6 @@
 {
   "name": "@vistta/js-testing",
-  "version": "0.0.1",
+  "version": "1.0.0-beta.0",
   "description": "Headless browser test runner for Vistta JS",
   "type": "module",
   "main": "index.js",
