@@ -20,7 +20,7 @@
   "dependencies": {
     "@vistta/console": "^1.1.0",
     "@vistta/fs": "^1.1.0",
-    "playwright-chromium": "^1.65.0"
+    "playwright-chromium": "^1.65.1"
   },
   "peerDependencies": {
     "@vistta/js": ">=0.0.1 || ^1.0.0-beta.0"
